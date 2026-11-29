@@ -1,5 +1,8 @@
 # Unreleased
 
+- Pass the hole-filled mask to `remove_small_objects` in `remove_debris_binary`
+  so interior holes remain filled in the cleaned binary output.
+
 - Preserve the requested Gaussian-kernel dtype under autocast instead of silently
   lowering its precision during construction.
 
