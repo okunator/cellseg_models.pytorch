@@ -438,7 +438,7 @@ def remove_debris_binary(binary_mask: np.ndarray) -> np.ndarray:
         binary_mask = binary_mask[..., 1]
 
     out_mask = ndi.binary_fill_holes(binary_mask)
-    out_mask = remove_small_objects(binary_mask.astype(bool), min_size=10)
+    out_mask = remove_small_objects(out_mask, min_size=10)
 
     return out_mask.astype("u1")
 
